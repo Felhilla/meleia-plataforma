@@ -159,6 +159,12 @@ a.kit-caso-enlace:hover { text-decoration: underline; }
 .kit-ingreso-frase { font-family: var(--fuente-titulos); font-size: clamp(1.4rem, 2.4vw, 2.1rem); line-height: 1.2; margin: 0; color: var(--texto); }
 .kit-ingreso-banda .kit-ingreso { margin: 0; max-width: none; --texto: #1F241B; --texto-suave: #5B5E52; --oro-texto: #7A5B1E; --borde: #DCD5C6; color: var(--texto); background: #FFFFFF; border-radius: var(--radio); box-shadow: 0 30px 80px rgba(0,0,0,.35); }
 .kit-ingreso-banda .kit-ingreso a, .kit-ingreso-banda .kit-ingreso .kit-enlace { color: #3A4733; }
+/* 16-dic: Germán no veía dónde escribir. Los campos heredaban el fondo oscuro del tema y el texto oscuro de la tarjeta
+   (texto casi negro sobre casi negro). Campos blancos, borde visible, etiquetas legibles y letra más grande. */
+.kit-ingreso-banda .kit-ingreso label { font-size: 1rem; font-weight: 700; color: #1F241B; margin-bottom: calc(-1 * var(--e2)); }
+.kit-ingreso-banda .kit-ingreso input { background: #FFFFFF; color: #1F241B; border: 2px solid #7C7F70; font-size: 1.05rem; min-height: 48px; padding: var(--e2) var(--e3); caret-color: #1F241B; }
+.kit-ingreso-banda .kit-ingreso input:focus { border-color: #3A4733; }
+.kit-ingreso-banda .kit-ingreso input:-webkit-autofill { -webkit-text-fill-color: #1F241B; box-shadow: 0 0 0 1000px #FFFFFF inset; }
 
 /* E46: módulos del Kit en banda propia, antes de Contacto. */
 .kit-cred-modulos { background: var(--fondo-alterno); }
